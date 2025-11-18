@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Al Ahli Fans</title>
+</head>
+<body style="font-family: Arial; direction: rtl; text-align: right; padding: 20px;">
+
+    <h1 style="color: green; text-align: center;">Al Ahli Fans</h1>
+
+    <div style="text-align: center; margin-bottom: 20px;">
+        <img src="https://l.top4top.io/p_3609hqs9h0.jpeg" 
+             alt="Al Ahli Fans Image" 
+             style="width: 350px; border-radius: 10px;">
+    </div>
+
+    <h2>المجموعة الخامسة</h2>
+
+    <h3>أعضاء المجموعة:</h3>
+    <ul>
+        <li>رائف رمزي موسى – 202505322</li>
+        <li>علي محمد سهلي – 202506746</li>
+        <li>واثق أحمد نجمي – 202507367</li>
+        <li>محمد يحيى هزازي – 202507825</li>
+    </ul>
+
+    <h3>وصف المشروع:</h3>
+    <p>
+       هذة الصفحة تصف جمالية جمهورالاهلي السعودي
+    </p>
+
+    <h3>رابط Google Drive:</h3>
+    <p>
+        <a href="https://drive.google.com/drive/folders/1CQ-dwmgQheKRAg-CNPvct4572A5H9Atj" 
+           target="_blank" 
+           style="color: blue; text-decoration: none;">
+           اضغط هنا لفتح مجلد Google Drive
+        </a>
+    </p>
+
+</body>
+</html>
